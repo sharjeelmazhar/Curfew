@@ -61,7 +61,7 @@ The phone tells you, within a few seconds, when:
 
 - someone logs in on a laptop ("James logged in · On family-pc at 8:55 PM"), admin accounts included. A login you allowed from the phone with **Log in without the password** is not announced
 - someone tries to cut the laptop off the network: airplane mode, turning the Wi-Fi off, disconnecting, a new Wi-Fi password, another network ("James tried to turn off the Wi-Fi · It was not allowed")
-- a child shuts down or restarts a computer, or somebody does at the login screen ("James shut down the computer"). Not when you do it from the phone, when a limit does it, or when an administrator does. 
+- a child shuts down or restarts a computer, or somebody does at the login screen ("James shut down the computer"). Not when you do it from the phone, when a limit does it, or when an administrator does, at the computer or from another one (with `sudo` on Linux; in a few cases Curfew cannot tell who it was, and then it tells you).
 - a computer lost its power while it was on: the power button held down, the plug pulled, or a power cut ("James was on when the power was lost"). You are told when it is back on
 - an account's daily screen time runs out (see **Daily limit** below), if you chose to be told
 
@@ -69,7 +69,7 @@ This works with the app closed too: Curfew stays in touch with the laptops and t
 
 The **bell** at the top of the home screen keeps every notification of the last 30 days, also the ones you swiped away or missed, with a number for the new ones. Tap one to go to that account. A bad-word alert has **See the picture**, which opens the screenshot taken at that moment; the alerts that need a look come first. **Clear all** empties the list. Below the list you choose what you want to be told about.
 
-If your phone was away from home, or the laptop had no Wi-Fi, you are told when both are home again; the notification shows when it happened, not when you were told. When a laptop shuts down, restarts or goes to sleep, the app shows that at once ("Shut down", "Asleep").
+If your phone was away from home, or the laptop had no Wi-Fi, you are told when both are home again; the notification shows when it happened, not when you were told. When a laptop shuts down, restarts or goes to sleep, the app shows that at once ("Shut down", "Asleep"), also if it was closed when it happened. It says "Off" when a restarted laptop has not come back after 5 minutes, and "Not answering" only when the laptop left no word.
 
 ### Screenshots
 
