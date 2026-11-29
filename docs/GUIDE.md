@@ -51,12 +51,18 @@ Time counts while the account is on the screen and unlocked. A locked screen doe
 
 The phone keeps a copy of the last screen time it saw. When a laptop is shut down or away from home, its page still has **Screen time**, showing that copy and when it was saved ("Last seen 8:55 PM"). See also "When a computer is off" below. As soon as the laptop is back, the numbers are up to date again: the laptop keeps counting even when it has no internet, and the phone picks it all up next time.
 
+### Only you can turn it off
+
+On a computer's page, turn on **Only you can turn it off**. Children can then no longer shut it down, restart it or put it to sleep: not from their account, not from the login screen, and a press of the power button does nothing. Administrators, your phone, and the limits and timers you set still can. It is off until you turn it on.
+
 ### Notifications
 
 The phone tells you, within a few seconds, when:
 
 - someone logs in on a laptop ("James logged in · On family-pc at 8:55 PM"), admin accounts included. A login you allowed from the phone with **Log in without the password** is not announced
 - someone tries to cut the laptop off the network: airplane mode, turning the Wi-Fi off, disconnecting, a new Wi-Fi password, another network ("James tried to turn off the Wi-Fi · It was not allowed")
+- a child shuts down or restarts a computer, or somebody does at the login screen ("James shut down the computer"). Not when you do it from the phone, when a limit does it, or when an administrator does. 
+- a computer lost its power while it was on: the power button held down, the plug pulled, or a power cut ("James was on when the power was lost"). You are told when it is back on
 - an account's daily screen time runs out (see **Daily limit** below), if you chose to be told
 
 This works with the app closed too: Curfew stays in touch with the laptops and the laptop tells the phone the moment something happens, the way a chat app gets its messages. Android then shows a quiet notice, **Watching 1 computer**, which you can hide by holding it. The first time, tap **Allow notifications** and **Allow** (to run in the background) on the home screen. On Xiaomi, Redmi and POCO phones also turn on **Autostart** for Curfew: the button is under the bell, **If notifications come late**.
@@ -204,6 +210,7 @@ It removes the service and everything it set up or stored, and the laptop is as 
 
 It is a remote control, not a lock. A determined child can still:
 
+- turn the computer off by holding the power button for a few seconds or pulling the plug; no program can stop that, but your phone is told when it is back on, and who was using it. **Only you can turn it off** stops every other way. If the BIOS has a setting such as "After power loss: turn on", the computer comes back by itself when the plug goes back in
 - turn the laptop back on after you shut it down (lock or log out their account, or set the timer again)
 - cut the laptop off from the network with a Wi-Fi switch on the laptop's case, or by pulling the cable on a desktop; the app then shows **Off** and you cannot reach it, including for a timer you have not yet set (a timer that is already running still fires, it lives on the laptop). **Airplane mode no longer works for this:** in a standard account its button is gone from the menu at the top right (from the next login after installing), and if it is switched on any other way (the Settings app, a key on the keyboard, the login screen) the laptop turns its Wi-Fi back on within a moment, tells them so and tells your phone; after three tries in two minutes it locks the screen. In an admin account airplane mode works as usual. They can also no longer join another Wi-Fi, type a new Wi-Fi password, forget a network, change the address or DNS, or turn Wi-Fi off: after installing, only an admin account can do any of that
 - start the laptop from a USB stick or another system if the firmware (BIOS) allows it
