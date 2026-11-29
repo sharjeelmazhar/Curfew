@@ -5,7 +5,7 @@ Everything the app can do, and what to do if something goes wrong. To install Cu
 ## Using the app
 
 - **Home screen:** one card per laptop. A glowing green power light means it is on; a dim one means off or out of reach. The line below says who is using it. For a laptop that is off it says when the phone last saw it. If a countdown is running you see it here.
-- **Tap a laptop:** one card per child, with how much time is left today and the buttons used most: **+30 min**, **Log in** (when they are not logged in) or **Log out** (when they are), **Unlock** (when their screen is locked), **Internet off** and **Shut down**. The camera button takes a screenshot of their screen now and shows it; Back returns to the laptop. Tap the card itself for everything else. Administrators are listed below the children, each with **Log in**, **Unlock** or **Log out**. Under them: **The whole computer** with Restart, Shut down and the timer.
+- **Tap a laptop:** one card per child, with how much time is left today and the buttons used most: **+30 min**, **Log in** (when they are not logged in) or **Log out** (when they are), **Unlock** (when their screen is locked), **Internet off** and **Shut down**. **Press and hold +30 min** to choose how much time (5 minutes to 1 hour). **Press and hold Log in** (or Unlock) to choose for how long: the time starts when they are in, they are warned before it ends, and then they are logged out; **Stay on** on their card takes that back. The camera button takes a screenshot of their screen now and shows it; Back returns to the laptop. Tap the card itself for everything else. Administrators are listed below the children, each with **Log in**, **Unlock** or **Log out**. Under them: **The whole computer** with Restart, Shut down and the timer.
 - **Tap an account:** five tabs, each with everything about one thing. **Time**: screen time, the daily limit (with **Back to the limit** to undo extra time given by mistake), bedtime and open hours. **Apps**: what is open, every app installed with its use, the blocked apps and the app switches. **Web**: the browsers' history, the filters, the blocked websites and that account's internet. **Safety**: the protection presets, screenshots, the alerts and who may log in. **Controls**: Lock screen, Log out, Restart, Shut down and the timer (an administrator has no Safety tab).
 - **The pencil** at the top of a laptop or an account gives it a name of your own ("Emma's computer", "Gaming"). The name exists only in the app; nothing changes on the laptop.
 
@@ -13,7 +13,7 @@ The timer either shuts the computer down or, with **Log out**, logs the children
 
 ### Logging someone in from the phone
 
-Open the account in the app and tap **Log in without the password**; the phone asks for your fingerprint. On Ubuntu (GNOME 45 or newer) the login screen then opens that account by itself, even if someone else's name was chosen there: nobody needs to touch the computer. On other systems they click their name at the login screen and are let in (if it is already asking for the password, they press Enter). The approval works once and only for two minutes. If the account is already logged in and locked, its screen simply unlocks.
+Open the account in the app and tap **Log in without the password**; the phone asks for your fingerprint. On Windows, and on Ubuntu, Fedora and Arch with GNOME 45 or newer, the computer then opens that account by itself, even if someone else's name was chosen or another child's desktop is showing: nobody needs to touch the computer, and a screen that went dark comes on again. On other Linux desktops they click their name at the login screen and are let in (if it is already asking for the password, they press Enter). The approval works once and only for two minutes. If the account is already logged in and locked, its screen simply unlocks.
 
 Nothing is stored on the phone and no password travels over the network.
 
@@ -41,7 +41,11 @@ The list travels over the home Wi-Fi signed but **not encrypted**, the same as e
 
 On a computer's page, **Screen time** shows the children's accounts (an administrator's time is only on that account's own page). At the top, **This week** compares the children; tap one to see their week as a bar chart, their average a day, their daily limit as a red line, and each login with its date and time ("2 Oct 2026, 8:55 PM") and when it logged out. Tap a bar to see that day. Logging out and back in adds to the same day's total; the day starts again at midnight, and 7 days are kept.
 
-On a child's page, **Apps** lists every app on that account with its time today and this week, most used first. Press and hold an app to block it, or to allow it again. At the top, one switch each blocks **Minecraft** (from any launcher, TLauncher too), **Discord**, **Roblox** and **Steam**.
+On a child's page, **Apps** lists every app on that account with its time today and this week, most used first. Press and hold an app to block it, or to allow it again. Each program is listed once, however its file or launcher is called.
+
+**Block a whole group** closes every program Curfew knows of one kind: **Games** (launchers and phone emulators too), **Chat apps**, **Cheats and cracks** (cheat tools, cheat clients, cracks, torrents, and a cheat found in Minecraft's mods folder), **Mod tools**, **VPNs and Tor**, and **Video and music** apps. Turn one program of a blocked group off again and only that one stays open; the page lists what is still allowed. A program Curfew does not know is not in any group: press and hold it to block it.
+
+Below, one switch each blocks **Minecraft** (from any launcher, TLauncher too), **Discord**, **Roblox** and **Steam**.
 
 Time counts while the account is on the screen and unlocked. A locked screen does not count, and neither does an account that was left logged in while someone else used the laptop after "Switch user". The laptop only counts while Curfew is installed, so the first day starts from the moment you install this version.
 
@@ -91,7 +95,7 @@ On an account's page, **Bedtime** sets the hours each night that account may not
 
 ### Blocked apps
 
-On an account's page, **Blocked apps** lists apps that child may not open, such as Minecraft or a game launcher. Choose from the apps seen on that account or common ones, or type a name. If they open one, it closes within a few seconds and you get a notification (at most once a minute per app). They see why only if **Show notices on the screen** is on for that account. This works with your phone away and after a restart. Admin accounts cannot be limited, and the same app stays usable on your own account.
+On an account's page, **Blocked apps** lists apps that child may not open, such as Minecraft or a game launcher. Choose from the apps seen on that account or common ones, or type a name. If they open one, it closes within a few seconds and you get a notification (at most once a minute per app). An app the computer starts by itself at login is closed too, but you are not told, because nobody opened it. They see why only if **Show notices on the screen** is on for that account. This works with your phone away and after a restart. Admin accounts cannot be limited, and the same app stays usable on your own account.
 
 It goes by the program's name. **If someone renames a program or copies it under another name, it gets past this.** It never closes Windows, the desktop or Curfew, and it closes a browser only if you choose that browser; to keep one site away use blocked websites. The app ends suddenly, so anything not saved in it is lost. Checking every 3 seconds uses too little of the computer to notice.
 
@@ -100,9 +104,9 @@ It goes by the program's name. **If someone renames a program or copies it under
 On a child's **Rules** tab:
 
 - **Adult filter**: adult websites do not open, and Google, YouTube and Bing show only safe results. It works in Firefox and the Chrome family. New children get it on by themselves.
-- **Block AI sites**: ChatGPT, Gemini, Claude, DeepSeek, Copilot, Perplexity, homework-answer sites and about 90 more. Choose **All the time** or **School hours** (Monday to Friday, 8 am to 3 pm). To block another site, add it under blocked websites.
+- **Block AI sites**: ChatGPT, Gemini, Claude, DeepSeek, Copilot, Perplexity, homework-answer sites and about 1,000 more. Choose **All the time** or **School hours** (Monday to Friday, 8 am to 3 pm). To block another site, add it under blocked websites.
 - **Bad searches**: you get a notification when a child searches for something bad, also when it is spelled in a tricky way ("p0rn", "p o r n") or backwards ("kcuf"), and a screenshot is taken at that moment if screenshots are on for them. This is always on.
-- **Catch bad words as they type**: you can also be told the moment a child *types* a bad word, in any app (Zoom, Teams, a browser, a chat), before they press enter or open any page, and every time they type one. Turn it on for a child under **Controls**. It watches only the word being typed right now, checks it against the same list (so tricky spellings and backwards words count too), and sends a notification and a screenshot the instant one matches. Nothing else they type is ever kept or sent — only the matched word, and never a password. It works on Linux and Windows, only while that child is the one using the computer, never an adult.
+- **Catch bad words as they type**: you can also be told the moment a child *types* a bad word, in any app (Zoom, Teams, a browser, a chat), before they press enter or open any page, and every time they type one. Turn it on for a child under **Controls**. It watches only the word being typed right now, checks it against the same list (so tricky spellings and backwards words count too), and sends a notification and a screenshot the instant one matches. Nothing else they type is ever kept or sent — only the matched word, and never a password. It works on Linux and Windows, only while that child is the one using the computer, never an adult. Keys held down in a game are not taken for words: a word made only of left-hand keys (W, A, S, D and around) does not count while a game is played that way, unless it is sent with Enter or the line has other writing in it.
 
 ### Safe from the start
 
@@ -126,7 +130,7 @@ After an update or a restart, Windows sometimes signs the last account in by its
 
 ### Open hours
 
-For when you are out: on an account's page, **Open hours** sets times of the week, Monday to Sunday, when that child can start the computer, click their name and be let in with no password. On Windows the login screen shows it as **name (open now)**; the plain name beside it still asks for the password.
+For when you are out: on an account's page, **Open hours** sets times when that child can start the computer, click their name and be let in with no password. On Windows the login screen shows it as **name (open now)**; the plain name beside it still asks for the password. Add as many times as you need; for each the app asks **just once** (a date, removed by itself afterwards) or **every week** (the days you choose), and the account's page lists them all.
 
 When the time ends the account is logged out or the computer shuts down, whenever they began. If they never logged in, the computer is left as it is. If the computer is off when you set the times, the change waits on your phone and arrives when it comes back on, as long as your phone can still reach the internet or the home Wi-Fi by then. Anyone at the computer during those times can click the name, so choose times when that is fine.
 
@@ -219,22 +223,24 @@ blocked with everything under it (`youtube.com` also blocks `www.youtube.com` an
 child's page has its own **Blocked websites** too, for sites only that account may not open.
 Some services use several addresses (YouTube also uses `youtu.be`); add each one.
 
-**Allow only certain websites.** Instead of blocking sites one by one, you can list the only sites a
+**Only these websites.** Instead of blocking sites one by one, you can list the only sites a
 child may open and block the whole rest of the web. On a computer's or a child's **Websites** screen,
-add a site under **Allow only certain websites** (for example `google.com`). While that list has
+add a site under **Only these websites** (for example `google.com`). While that list has
 anything in it, every other site is blocked. The browser checks the address before it opens, so a VPN
 does not get around it — whatever the network does, only the sites you listed load. The computer's
 allow list and a child's own are used together. Clear the list to go back to the ordinary blocklist.
 
 Allow-only works inside the web browsers. Other programs, such as Microsoft Teams (which has a YouTube tab
-inside it) or Zoom, are not browsers: to stop a site in **every** program, add it under **Block certain
+inside it) or Zoom, are not browsers: to stop a site in **every** program, add it under **Block
 websites** as well. That list is enforced by the computer's firewall for the whole account.
 
 **Set for class.** On a child's **Safety** tab, **For class** does it all in one tap: only Zoom, Teams,
-Gmail, Google Classroom, Docs, Drive, Meet and DuckDuckGo open in the browsers; games and Terminal are
-closed; and YouTube and TikTok (`youtube.com`, `youtu.be`, `youtube-nocookie.com`, `googlevideo.com`,
-`ytimg.com`, `tiktok.com`) are blocked in every program, also inside Teams. **For games** opens the web
-and YouTube again, keeps any site you blocked yourself, and lets Minecraft (TLauncher too) and Roblox start
+Gmail, Google Classroom, Docs, Drive, Meet and DuckDuckGo open in the browsers; games, chat apps,
+mod tools, cheats, VPNs, video apps and Terminal are closed; and YouTube, TikTok, Instagram, Snapchat, Twitch,
+Netflix and Discord are blocked in every program, also inside Teams. **For games** opens the web,
+YouTube, TikTok, Twitch and Discord again and allows games, chat and video apps; cheats, cracks, VPNs and Terminal
+stay closed. It keeps any site you blocked yourself (Instagram, Snapchat and Netflix stay blocked after a class until
+you open them), and lets Minecraft (TLauncher too) and Roblox start
 under **Only installed programs** by allowing their own folders.
 
 Some services use several addresses (YouTube also uses `youtu.be`); add each one. The switch
@@ -250,6 +256,15 @@ own account nothing is changed: Wi-Fi and Bluetooth are yours to change. Childre
 Wi-Fi, one or both at once, but never through a network plugged in by USB: a phone's tethering, a USB network adapter or a USB Wi-Fi stick. A USB network adapter or dock that is connected while you are logged in to an admin account is remembered as yours, and then children can use it too. When both the cable and Wi-Fi are connected, the computer uses the cable and moves to Wi-Fi by itself if the cable goes. On Windows, Wi-Fi normally disconnects while a cable is in, so the move takes a few seconds while it reconnects. Your phone keeps reaching the computer through the move: from version 1.5.7 Curfew notices the change at once instead of after a minute or two of showing Off.
 
 **On Windows website blocking is thinner.** It tells Windows itself to find nothing for a blocked site and every address under it, and adds the settings of Edge, Chrome, Brave and Firefox. That works for programs that ask Windows where a site is, but only while a child is on the screen, not per account. A browser or app that looks up addresses on its own (private DNS, a built-in VPN, Tor) gets past it. Firefox, Chrome and Edge private windows are blocked (Brave gets the same settings, not yet seen working); a browser Curfew does not know about is not.
+
+### Class times
+
+On a child's **Time** tab, **Class times** is the child's timetable. For each class choose when it is (every week on some days, or once) and the app it is held on: Zoom, Teams, Google Meet, Webex, GoTo Meeting, Jitsi, WhatsApp or Discord. During a class only its own app is open; the other meeting apps and their websites are closed. With Teams from 11 to 12 and Zoom from 3 to 3:30, Zoom cannot be opened in the first class and Teams cannot be opened in the second. The app opens by itself 5 minutes before the class, also when you blocked it, and is blocked again afterwards.
+
+- **Only class during class** (on at first) closes everything **For class** closes while a class is on: games, chat, video and other websites. When the class ends, everything is as you had set it. Add the school's own websites below it.
+- **Meeting apps only for classes** keeps Zoom, Teams and the others closed at all other times. A class that runs late has 10 more minutes.
+
+To close or open one meeting app always, use the **Meeting apps** switches on the **Apps** tab. A meeting in a browser tab that was already open when the class ends can go on until the tab is closed.
 
 ## Which phones and computers
 
