@@ -1,0 +1,50 @@
+Package: curfew
+Version: 1.6.3
+Architecture: amd64
+Maintainer: Sharjeel Mazhar <sharjeelmazhar@users.noreply.github.com>
+Installed-Size: 5512
+Depends: systemd, iptables
+Recommends: avahi-daemon
+Suggests: libnotify-bin
+Filename: ./curfew_1.6.3_amd64.deb
+Size: 2364636
+MD5sum: 0b26b303f68fc65c98ea9e0df0173fc4
+SHA1: 92263c714adc8fdfe8bafe823e7a779b342176cf
+SHA256: e4879806f53651be4f4067b11dbaba4bf7e01747d7459f9fd875a1b529c6d8e3
+Section: admin
+Priority: optional
+Homepage: https://github.com/sharjeelmazhar/Curfew
+Description: See and control this computer from a paired phone at home
+ The laptop side of Curfew. A paired Android phone on the same Wi-Fi can see
+ who is logged in, shut the computer down now or after a countdown, lock or
+ log out an account, let an account in without its password being typed, and
+ turn the internet off for one account.
+ .
+ Installing this package also adds the Curfew package source, so later
+ versions arrive with "sudo apt update && sudo apt upgrade".
+
+Package: curfew
+Version: 1.6.3
+Architecture: arm64
+Maintainer: Sharjeel Mazhar <sharjeelmazhar@users.noreply.github.com>
+Installed-Size: 4852
+Depends: systemd, iptables
+Recommends: avahi-daemon
+Suggests: libnotify-bin
+Filename: ./curfew_1.6.3_arm64.deb
+Size: 2029740
+MD5sum: 5fe9a5f09281fd806c69c0ab54ea141c
+SHA1: 1c3b1517ccecaf870d0e4a3e5f7faece3ccc8b5d
+SHA256: 87ca7897766f5c44956af483b24195f856971fd577d41df8df684d7508b469c4
+Section: admin
+Priority: optional
+Homepage: https://github.com/sharjeelmazhar/Curfew
+Description: See and control this computer from a paired phone at home
+ The laptop side of Curfew. A paired Android phone on the same Wi-Fi can see
+ who is logged in, shut the computer down now or after a countdown, lock or
+ log out an account, let an account in without its password being typed, and
+ turn the internet off for one account.
+ .
+ Installing this package also adds the Curfew package source, so later
+ versions arrive with "sudo apt update && sudo apt upgrade".
+
