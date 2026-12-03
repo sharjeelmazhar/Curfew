@@ -45,7 +45,7 @@ On a child's page, **Apps** lists every app on that account with its time today 
 
 **Block a whole group** closes every program Curfew knows of one kind: **Games** (launchers and phone emulators too), **Chat apps**, **Cheats and cracks** (cheat tools, cheat clients, cracks, torrents, and a cheat found in Minecraft's mods folder), **Mod tools**, **VPNs and Tor**, and **Video and music** apps. Turn one program of a blocked group off again and only that one stays open; the page lists what is still allowed. A program Curfew does not know is not in any group: press and hold it to block it.
 
-Below, one switch each blocks **Minecraft** (from any launcher, TLauncher too), **Discord**, **Roblox** and **Steam**.
+Below, one switch each blocks **Minecraft** (from any launcher, TLauncher too), **Discord**, **Roblox**, **Steam** and **Android emulators** (BlueStacks, LDPlayer, Nox, MEmu, GameLoop, MuMu and others). Sites you block stay blocked inside an emulator you allow. Virtual machines (VirtualBox, VMware, WSL and the like) are in **VPNs and Tor**, because what runs inside them passes every rule.
 
 Time counts while the account is on the screen and unlocked. A locked screen does not count, and neither does an account that was left logged in while someone else used the laptop after "Switch user". The laptop only counts while Curfew is installed, so the first day starts from the moment you install this version.
 
@@ -62,7 +62,7 @@ The phone tells you, within a few seconds, when:
 - someone logs in on a laptop ("James logged in · On family-pc at 8:55 PM"), admin accounts included. A login you allowed from the phone with **Log in without the password** is not announced
 - someone tries to cut the laptop off the network: airplane mode, turning the Wi-Fi off, disconnecting, a new Wi-Fi password, another network ("James tried to turn off the Wi-Fi · It was not allowed")
 - a child shuts down or restarts a computer, or somebody does at the login screen ("James shut down the computer"). Not when you do it from the phone, when a limit does it, or when an administrator does, at the computer or from another one (with `sudo` on Linux; in a few cases Curfew cannot tell who it was, and then it tells you).
-- a computer lost its power while it was on: the power button held down, the plug pulled, or a power cut ("James was on when the power was lost"). You are told when it is back on
+- a computer went off without shutting down: the power button held down, the plug pulled, a power cut or a freeze ("Went off without shutting down · James was using it when it went off suddenly"). You are told when it is back on, with the time it went off ("Went off yesterday at 6:07 PM")
 - an account's daily screen time runs out (see **Daily limit** below), if you chose to be told
 
 This works with the app closed too: Curfew stays in touch with the laptops and the laptop tells the phone the moment something happens, the way a chat app gets its messages. Android then shows a quiet notice, **Watching 1 computer**, which you can hide by holding it. The first time, tap **Allow notifications** and **Allow** (to run in the background) on the home screen. On Xiaomi, Redmi and POCO phones also turn on **Autostart** for Curfew: the button is under the bell, **If notifications come late**.
@@ -109,10 +109,11 @@ It goes by the program's name. **If someone renames a program or copies it under
 
 On a child's **Rules** tab:
 
-- **Adult filter**: adult websites do not open, and Google, YouTube and Bing show only safe results. It works in Firefox and the Chrome family. New children get it on by themselves.
+- **Adult filter**: adult websites do not open, and Google, YouTube and Bing show only safe results. Film-copying sites like NetMirror are closed with it, in the browser and in their apps. It works in Firefox and the Chrome family. New children get it on by themselves.
 - **Block AI sites**: ChatGPT, Gemini, Claude, DeepSeek, Copilot, Perplexity, homework-answer sites and about 1,000 more. Choose **All the time** or **School hours** (Monday to Friday, 8 am to 3 pm). To block another site, add it under blocked websites.
-- **Bad searches**: you get a notification when a child searches for something bad, also when it is spelled in a tricky way ("p0rn", "p o r n") or backwards ("kcuf"), and a screenshot is taken at that moment if screenshots are on for them. This is always on.
-- **Catch bad words as they type**: you can also be told the moment a child *types* a bad word, in any app (Zoom, Teams, a browser, a chat), before they press enter or open any page, and every time they type one. Turn it on for a child under **Controls**. It watches only the word being typed right now, checks it against the same list (so tricky spellings and backwards words count too), and sends a notification and a screenshot the instant one matches. Nothing else they type is ever kept or sent — only the matched word, and never a password. It works on Linux and Windows, only while that child is the one using the computer, never an adult. Keys held down in a game are not taken for words: a word made only of left-hand keys (W, A, S, D and around) does not count while a game is played that way, unless it is sent with Enter or the line has other writing in it.
+- **Bad searches**: you get a notification when a child searches for something bad, also when it is spelled in a tricky way ("p0rn", "p o r n", "f*ck", "fu.ck", "fuuuck", fancy or upside-down letters) or backwards ("kcuf"), and a screenshot is taken at that moment if screenshots are on for them. Searches on Google, Bing, DuckDuckGo, YouTube, TikTok, Reddit, X, Yahoo, Yandex, Baidu, Pinterest, Facebook and Wikipedia count, and so does opening a page whose title or site name is bad (an adult site with an innocent title too). Bad words in Urdu and Hindi count, in Roman letters and in their own script. This is always on.
+- **Catch bad words as they type**: you can also be told the moment a child *types* a bad word, in any app (Zoom, Teams, a browser, a chat), before they press enter or open any page, and every time they type one. Turn it on for a child under **Controls**. It watches only the line being typed right now, checks it against the same list (so tricky spellings, words split with spaces or dots, and backwards words count too), and sends a notification and a screenshot the instant one matches. Nothing else they type is ever kept or sent — only the matched word, and never a password. It works on Linux and Windows, only while that child is the one using the computer, never an adult. Keys held down in a game are not taken for words: a word made only of left-hand keys (W, A, S, D and around) does not count while a game is played that way, unless it is sent with Enter or the line has other writing in it.
+- **What kind of message it was**: besides bad words, Curfew notices messages that need a parent's look, typed or searched, in English, Urdu and Hindi, and says which kind under the alert: **a love message** ("I love you", "luv u", "be my gf", "tumse pyar hai"), **what strangers ask children for** ("send me a pic", "don't tell your parents", "delete this chat", "free robux"), **about hurting themselves** ("kms", "I want to die"), **a threat** ("kys", "I will kill you") and **about drugs** ("vape", "smoke weed"). A love message is also told when it is meant kindly ("love you mom"). Short everyday words kids use all day ("bc", "damn") are left out on purpose. Text that is pasted, not typed, is not seen.
 
 ### Safe from the start
 
@@ -176,7 +177,7 @@ using the number (or the name) from the list. That phone can no longer control t
 
 ## Changing the Wi-Fi later
 
-After installing, only an admin account can change the network. In the other accounts the network switches and settings simply do nothing; they do not ask for a password, so your password is never typed in a child's account. To join a new Wi-Fi, log in to your admin account and connect as usual; the network is then available in every account. On Windows only the networks joined that way can be used, at the login screen too: a network joined any other way stays blocked until you join it from your admin account. If a child deletes ("forgets") one of your saved networks, Curfew puts it back within a few seconds; to remove a network for good, forget it from your admin account. To give everyone that freedom back: `sudo rm /etc/polkit-1/rules.d/10-curfew-network.rules`.
+After installing, only an admin account can change the network. In the other accounts the network switches and settings simply do nothing; they do not ask for a password, so your password is never typed in a child's account. To join a new Wi-Fi, log in to your admin account and connect as usual; the network is then available in every account. On Windows only the networks joined that way can be used, at the login screen too: a network joined any other way stays blocked until you join it from your admin account. The Wi-Fi and airplane-mode buttons are gone from the Windows login and lock screens. If a child deletes ("forgets") one of your saved networks, Curfew puts it back within a few seconds; to remove a network for good, forget it from your admin account. To give everyone that freedom back: `sudo rm /etc/polkit-1/rules.d/10-curfew-network.rules`.
 
 ## Using it away from home
 
@@ -228,7 +229,9 @@ On a computer's page, **Blocked websites** lists the sites children cannot open.
 example `youtube.com`), or long-press a page in a browser's history and choose **Block**. A site is
 blocked with everything under it (`youtube.com` also blocks `www.youtube.com` and `m.youtube.com`). Each
 child's page has its own **Blocked websites** too, for sites only that account may not open.
-Some services use several addresses (YouTube also uses `youtu.be`); add each one.
+A service's other addresses come with it: blocking `discord.com` also blocks `discord.gg`, and `youtube.com` also blocks `youtu.be`. The same name under other endings (`discord.pk`, `youtube.co.uk`) is blocked too.
+
+**At once.** When you block a site, a child who has it open is cut off within about two seconds: a chat stops, a video stops loading, and the page cannot be refreshed. The browser does not need to be closed. On Windows, Edge may take up to 15 minutes before it shows its own "blocked" page; the site does not work in the meantime.
 
 **Only these websites.** Instead of blocking sites one by one, you can list the only sites a
 child may open and block the whole rest of the web. On a computer's or a child's **Websites** screen,
@@ -250,7 +253,7 @@ stay closed. It keeps any site you blocked yourself (Instagram, Snapchat and Net
 you open them), and lets Minecraft (TLauncher too) and Roblox start
 under **Only installed programs** by allowing their own folders.
 
-Some services use several addresses (YouTube also uses `youtu.be`); add each one. The switch
+The switch
 **Block private windows** turns off private and incognito windows for children, so every page they
 open stays in the history. Administrators are never limited. Airplane mode is hidden in children's accounts (top-right menu and Settings) and on the login screen; children cannot switch Bluetooth on or off either, and its button is hidden from them.
 
@@ -262,7 +265,7 @@ are told ("tried to turn the speaker down"). Children cannot pair, remove or dis
 own account nothing is changed: Wi-Fi and Bluetooth are yours to change. Children reach the internet through the computer's own cable and
 Wi-Fi, one or both at once, but never through a network plugged in by USB: a phone's tethering, a USB network adapter or a USB Wi-Fi stick. A USB network adapter or dock that is connected while you are logged in to an admin account is remembered as yours, and then children can use it too. When both the cable and Wi-Fi are connected, the computer uses the cable and moves to Wi-Fi by itself if the cable goes. On Windows, Wi-Fi normally disconnects while a cable is in, so the move takes a few seconds while it reconnects. Your phone keeps reaching the computer through the move: from version 1.5.7 Curfew notices the change at once instead of after a minute or two of showing Off.
 
-**On Windows website blocking is thinner.** It tells Windows itself to find nothing for a blocked site and every address under it, and adds the settings of Edge, Chrome, Brave and Firefox. That works for programs that ask Windows where a site is, but only while a child is on the screen, not per account. A browser or app that looks up addresses on its own (private DNS, a built-in VPN, Tor) gets past it. Firefox, Chrome and Edge private windows are blocked (Brave gets the same settings, not yet seen working); a browser Curfew does not know about is not.
+**On Windows website blocking is thinner.** It tells Windows itself to find nothing for a blocked site and every address under it, and adds the settings of Edge, Chrome, Brave and Firefox. That works for programs that ask Windows where a site is, but only while a child is on the screen, not per account. Since 1.6.3 a child's programs cannot look up addresses on their own (their own DNS, or DNS over HTTPS), so phone emulators and other apps keep to the list too. A built-in VPN or Tor still gets past it: block those under **VPNs and Tor**. Firefox, Chrome and Edge private windows are blocked (Brave gets the same settings, not yet seen working); a browser Curfew does not know about is not.
 
 ### Class times
 
